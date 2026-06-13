@@ -1,0 +1,19 @@
+# Core web app
+fastapi>=0.115.0
+uvicorn>=0.30.0
+jinja2>=3.1.4
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+
+# Optional model/runtime clients
+openai>=1.30.1
+
+# Optional Azure integrations
+azure-ai-projects>=1.0.0b10
+azure-cosmos>=4.7.0
+azure-ai-contentsafety>=1.0.0
+azure-monitor-opentelemetry-exporter>=1.0.0b51
+azure-search-documents>=11.6.0
+
+# Testing
+pytest>=8.3.0

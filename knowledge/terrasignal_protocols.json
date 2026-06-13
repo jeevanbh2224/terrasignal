@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Commune Decision Thresholds",
+    "source": "terrasignal_protocols.json",
+    "content": "If commune risk score is 0.75 or higher, output EVACUATE NOW. If 0.45 to 0.74, output SHELTER IN PLACE. If below 0.45, output STANDBY."
+  },
+  {
+    "title": "Responder Capacity Rule",
+    "source": "terrasignal_protocols.json",
+    "content": "Maintain at least 20 percent reserve responder teams to handle secondary incidents and downstream commune spillover."
+  },
+  {
+    "title": "Safety Messaging Rule",
+    "source": "terrasignal_protocols.json",
+    "content": "Public alerts must avoid panic-inducing language, provide concise next actions, and avoid personal data."
+  }
+]

@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*.log
+.env
+.DS_Store
+data/events_local.jsonl

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "doc-001",
+    "title": "Flood Severity Classification Framework",
+    "category": "classification",
+    "content": "TerraSignal uses a 5-tier hazard classification for Houston flood and storm events. Severity 1 (Normal): Risk below 0.20, all systems operational, no action required. Severity 2 (Advisory): Risk 0.20–0.39, monitoring increased, standby teams alerted, prepare shelter capacity in low-lying districts. Severity 3 (Warning): Risk 0.40–0.59, protective actions begin for exposed areas, emergency shelters activated, road closures begin on bayou-adjacent routes. Severity 4 (Emergency): Risk 0.60–0.79, partial evacuation of highest-risk communes, all emergency services deployed, command center activated, mutual aid triggered with nearby counties. Severity 5 (Critical): Risk 0.80+, full evacuation support, aerial rescue operations authorized, state coordination requested, full resource mobilization including National Guard support.",
+    "source": "Houston Office of Emergency Management — Hazard Response Standard Operating Procedures v1.0"
+  },
+  {
+    "id": "doc-002",
+    "title": "Zone Evacuation Procedures",
+    "category": "evacuation",
+    "content": "Houston response communes are divided into Northbank, Riverside, Highplain, Eastport, and Meadowline based on elevation, drainage, and storm exposure. Northbank (High Risk): Evacuate at Severity 3+. Primary evacuation route is Main Street outbound to Shelter-Alpha at the George R. Brown Convention Center. Secondary route via I-10 westbound. Residents with mobility needs should call 911 for assisted evacuation. Riverside (Medium Risk): Evacuate at Severity 4+. Route via Bayou Crossing to Shelter-Beta at NRG Center. Highplain (Lower Risk): Evacuate at Severity 5 only. Shelter-Gamma at a designated county facility. All shelters are stocked with 72-hour emergency supplies per person. Pet-friendly areas are designated at each shelter.",
+    "source": "Houston Urban Resilience Plan 2025 — Chapter 7: Evacuation Routes and Assembly Points"
+  },
+  {
+    "id": "doc-003",
+    "title": "Hospital and Medical Resource Protocols",
+    "category": "medical",
+    "content": "During flood and storm emergencies, medical resources are managed under the Metro Medical Coordination desk. Hospital surge capacity thresholds: Texas Medical Center primary sites — normal capacity 1,200 beds, surge capacity 1,700 beds. Community hospitals — normal 500 beds, surge 800 beds. At Severity 3+, elective procedures are cancelled and discharge protocols accelerated. At Severity 4+, field treatment sites are deployed near shelter locations. Ambulance pre-positioning: at Severity 2, two additional ambulances dispatched to the highest-risk commune. At Severity 3+, all off-duty paramedic staff recalled. Medical supply cache locations: central warehouse and northern distribution hub.",
+    "source": "Houston Regional Medical Coordination Protocol v1.0"
+  },
+  {
+    "id": "doc-004",
+    "title": "Emergency Resource Allocation Policy",
+    "category": "resources",
+    "content": "Resource allocation during hazard events follows a tiered priority model. Tier 1 (Life Safety): Ambulances, rescue boats, swift-water teams — deployed first regardless of other needs. Tier 2 (Infrastructure Protection): Pumping units, sandbag teams, power restoration engineers — deployed to prevent cascading failures. Tier 3 (Logistics Support): Supply trucks, temporary shelters, communications equipment — deployed once Tier 1 and 2 are secured. Resource pool is maintained at: 20 ambulances, 15 fire engines, 10 rescue boats, 50 pumping units, 200,000 sandbags, 8 mobile generators. Mutual aid requests to neighboring counties can be activated by the Incident Commander at Severity 3+. State-level resource requests require Severity 4+ declaration.",
+    "source": "Houston Emergency Resource Management Plan — Section 4: Resource Tiers and Activation"
+  },
+  {
+    "id": "doc-005",
+    "title": "Public Communication and Alert Standards",
+    "category": "communications",
+    "content": "Emergency alerts must be issued within 15 minutes of a severity level change. All alerts are published in English and Spanish, with additional Arabic and Vietnamese translations when Severity 4+ impacts large populations. Alert channels: (1) Wireless emergency alerts; (2) SMS and cell broadcast to all mobile phones in affected communes; (3) Local radio and TV; (4) Official city social media accounts. Alert content must include: current severity level, affected communes, recommended action (shelter-in-place vs evacuate), shelter locations, and emergency contact number (911). Alerts must not use technical jargon. Accessibility: all alerts must have audio description and be screen-reader compatible.",
+    "source": "Houston Public Alerting Standard 2025 — Public Warning and Information Guidance"
+  },
+  {
+    "id": "doc-006",
+    "title": "Power and Infrastructure Failure Response",
+    "category": "infrastructure",
+    "content": "Power outages during flood and storm events are managed under the Critical Infrastructure Protection protocol. Priority restoration order: (1) Hospitals and emergency shelters — maximum 30-minute outage tolerance, backup generators auto-start; (2) Water treatment plants and pumping stations — maximum 1-hour outage, manual generator deployment; (3) Traffic signal systems — maximum 2-hour outage, traffic officers deployed to critical intersections; (4) Residential areas — restored after critical infrastructure. If power grid failure is anticipated, utility partners must be notified at Severity 2 to pre-position restoration crews. Flood-prone underground cables in the lowest-risk communes are monitored closely. Overhead lines in higher-exposure areas must be de-energized at Severity 3 if flooding is within 500m. Mobile backup power units are staged at a regional depot.",
+    "source": "Houston Resilience Plan 2025 — Critical Infrastructure: Power Systems"
+  },
+  {
+    "id": "doc-007",
+    "title": "Incident Command Structure",
+    "category": "governance",
+    "content": "Hazard response is governed under the city and county emergency management framework. At Severity 1–2, operational command rests with the city emergency office. At Severity 3, a regional coordination group is activated. At Severity 4–5, state coordination may be requested. The Incident Commander (IC) has authority to close roads, order evacuations, requisition private property, and request mutual aid. All decisions at Severity 3+ must be logged for audit trail. TerraSignal outputs (signal readings, agent assessments, resource allocations) must be submitted to the IC every 15 minutes as a situation report.",
+    "source": "Houston Emergency Coordination Act 2025 — Municipal and Regional Action in Extraordinary Events"
+  },
+  {
+    "id": "doc-008",
+    "title": "Water Level Sensor Thresholds and Calibration",
+    "category": "sensors",
+    "content": "TerraSignal ingests water and weather data from 12 synthetic sensor stations across Houston's bayous and flood corridors. Sensor IDs and locations: S01 (Buffalo Bayou), S02 (Brays Bayou), S03 (White Oak Bayou), S04 (Gulf Freeway corridor), S05–S12 (distributed across communes). Normal operating range: synthetic signal score 0–1. Calibration is performed monthly; readings outside ±5% of calibrated baseline trigger a sensor health alert. Data transmission interval: every 60 seconds under normal conditions, every 10 seconds when risk exceeds 0.60. If a sensor goes offline, the system interpolates from adjacent sensors. All sensor data is archived in Cosmos DB with a 90-day retention policy. Sensor tamper alerts are forwarded to the local emergency operations team for investigation.",
+    "source": "Houston Drainage Sensor Network Technical Manual, Revision 1"
+  }
+]
