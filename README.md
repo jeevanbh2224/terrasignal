@@ -46,9 +46,8 @@ The run loop is:
 4. API serves current state and history.
 5. Dashboard consumes `/api/stream` and renders live updates.
 
-## Event Brief Coverage Matrix
+## Coverage Matrix
 
-This project is aligned to the event document requirements, while using a non-learning scenario as allowed by organizer clarification embedded in the brief text.
 
 - Multi-agent system and orchestration:
   - Implemented in `agents/orchestrator.py` with specialized agents and multi-step flow.
@@ -56,7 +55,7 @@ This project is aligned to the event document requirements, while using a non-le
   - Deterministic, explainable scoring/allocation logic in `agents/triage_agent.py` and `agents/resource_agent.py`.
 - Microsoft Foundry usage:
   - Foundry project endpoint and OpenAI client path in `agents/foundry_client.py`.
-- At least one Microsoft IQ layer (core requirement):
+- Microsoft IQ layer:
   - Foundry IQ-aligned retrieval implemented using Azure AI Search index + runtime retrieval in `agents/knowledge_agent.py`.
 - External tools/APIs:
   - Azure OpenAI/Foundry, Cosmos DB, Content Safety, App Insights, Maps, and Azure Search integrations.
